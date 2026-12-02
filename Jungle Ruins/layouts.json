@@ -1,0 +1,62 @@
+{
+ "G3_3_1653469532": {
+  "layout": "A",
+  "orientation": "diag",
+  "mirrored": true
+ },
+ "G3_3_1750729078": {
+  "layout": "C",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G3_3_183119102": {
+  "layout": "A",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G3_3_2041242077": {
+  "layout": "C",
+  "orientation": "rot270",
+  "mirrored": false
+ },
+ "G3_3_2084596519": {
+  "layout": "B",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G3_3_2807339132": {
+  "layout": "A",
+  "orientation": "diag",
+  "mirrored": true
+ },
+ "G3_3_3196937374": {
+  "layout": "C",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G3_3_332211282": {
+  "layout": "A",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G3_3_3322951381": {
+  "layout": "B",
+  "orientation": "rot90",
+  "mirrored": false
+ },
+ "G3_3_4191449569": {
+  "layout": "A",
+  "orientation": "rot270",
+  "mirrored": false
+ },
+ "G3_3_533103131": {
+  "layout": "A",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G3_3_917639330": {
+  "layout": "A",
+  "orientation": "id",
+  "mirrored": false
+ }
+}

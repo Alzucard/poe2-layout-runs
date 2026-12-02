@@ -1,0 +1,17 @@
+{
+ "G1_12_2418895987": {
+  "layout": "A",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G1_12_3051107851": {
+  "layout": "B",
+  "orientation": "id",
+  "mirrored": false
+ },
+ "G1_12_3762578433": {
+  "layout": "A",
+  "orientation": "diag",
+  "mirrored": true
+ }
+}
